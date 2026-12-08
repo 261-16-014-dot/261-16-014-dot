@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; FAQ | Sundarban Trails</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">Sundarban Trails</a>
+      <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages &amp; Pricing</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container section-pad">
+    <nav aria-label="Breadcrumb" class="breadcrumb"><a href="index.html">Home</a> &raquo; Contact</nav>
+    <h1>Contact Us &amp; Frequently Asked Questions</h1>
+
+    <div class="two-col-grid">
+      <section class="card border-emerald">
+        <h2>Dhaka Head Office</h2>
+        <p><strong>Address:</strong> House 42, Road 7A, Dhanmondi, Dhaka-1209</p>
+        <p><strong>Hotline:</strong> +880 1711-000000 (Sat–Thu, 9:30 AM – 7:30 PM)</p>
+        <p><strong>Email:</strong> bookings@sundarbantrails.com.bd</p>
+
+        <h3>Frequently Asked Questions</h3>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">Are Forest Department permits included?</button>
+          <div class="faq-answer">Yes—all government entry fees, Kotka &amp; Karamjal sanctuary access, and armed forest guards are included.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">How does the 10% group discount apply?</button>
+          <div class="faq-answer">Any reservation with 5 or more travellers automatically receives a 10% discount on both package rates and selected add-ons.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false">Can we reschedule due to Bay of Bengal weather advisories?</button>
+          <div class="faq-answer">Yes—if BIWTA or the Forest Department issues a cautionary signal, you can reschedule free of charge or claim a full refund.</div>
+        </div>
+      </section>
+
+      <section class="card border-teal">
+        <h2>Send Us a Message</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="contactName">Your Name *</label>
+            <input type="text" id="contactName" required>
+            <span class="error-msg" id="errContactName"></span>
+          </div>
+          <div class="form-row">
+            <label for="contactEmail">Your Email *</label>
+            <input type="email" id="contactEmail" required>
+            <span class="error-msg" id="errContactEmail"></span>
+          </div>
+          <div class="form-row">
+            <label for="contactSubject">Subject *</label>
+            <input type="text" id="contactSubject" required>
+            <span class="error-msg" id="errContactSubject"></span>
+          </div>
+          <div class="form-row">
+            <label for="contactMessage">Message *</label>
+            <textarea id="contactMessage" rows="4" required></textarea>
+            <span class="error-msg" id="errContactMessage"></span>
+          </div>
+          <button type="submit" class="btn btn-emerald">Send Inquiry</button>
+          <div id="contactFeedback" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Sundarban Trails | House 42, Road 7A, Dhanmondi, Dhaka | +880 1711-000000</p>
+      <p class="footer-links">
+        <a href="index.html">Home</a> &bull;
+        <a href="about.html">About</a> &bull;
+        <a href="destinations.html">Destinations</a> &bull;
+        <a href="packages.html">Packages</a> &bull;
+        <a href="booking.html">Booking</a> &bull;
+        <a href="contact.html">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <button id="scrollTopBtn" aria-label="Scroll to Top" title="Back to top">&#8679;</button>
+  <script src="app.js"></script>
+</body>
+</html>

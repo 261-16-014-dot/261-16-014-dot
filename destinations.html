@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Destinations | Sundarban Trails</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">Sundarban Trails</a>
+      <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destinations.html" class="active">Destinations</a></li>
+          <li><a href="packages.html">Packages &amp; Pricing</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container section-pad">
+    <nav aria-label="Breadcrumb" class="breadcrumb"><a href="index.html">Home</a> &raquo; Destinations</nav>
+    <h1>Explore Domestic Destinations</h1>
+    <form class="filter-bar" aria-label="Filter Destinations">
+      <div class="filter-group">
+        <label for="regionFilter">Filter by Region:</label>
+        <select id="regionFilter">
+          <option value="all">All Regions (4)</option>
+          <option value="khulna">Khulna (Sundarbans)</option>
+          <option value="chattogram">Chattogram (Cox's Bazar)</option>
+          <option value="sylhet">Sylhet (Tea &amp; Wetlands)</option>
+          <option value="hilltracts">Hill Tracts (Bandarban)</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="priceRange">Max Budget: <strong id="priceRangeVal">BDT 15,000</strong></label>
+        <input type="range" id="priceRange" min="5000" max="15000" step="500" value="15000">
+      </div>
+    </form>
+    <p id="filterCount" aria-live="polite">Showing 4 of 4 destinations</p>
+
+    <section class="card-grid" id="destinationGrid">
+      <article class="card dest-card border-emerald" data-region="khulna" data-price="9500">
+        <img src="images/sundarbans.jpeg" alt="Spotted deer and tourist vessel in Sundarbans forest">
+        <span class="tag-emerald">Khulna Wildlife Cruise</span>
+        <h2>Sundarbans Mangrove Forest</h2>
+        <p>3 Days / 2 Nights Kotka, Jamtola Sea Beach &amp; Karamjal Sanctuary.</p>
+        <p class="price-highlight">BDT 9,500 / person</p>
+        <a href="destination-detail.html" class="btn btn-emerald">View Itinerary</a>
+      </article>
+      <article class="card dest-card border-teal" data-region="chattogram" data-price="7500">
+        <img src="images/coxsbazar.jpeg" alt="Golden beach sunset in Cox's Bazar">
+        <span class="tag-teal">Chattogram Coastal Escape</span>
+        <h2>Cox's Bazar &amp; Inani Beach</h2>
+        <p>3 Days / 2 Nights Kolatoli, Himchari Waterfall &amp; Marine Drive.</p>
+        <p class="price-highlight">BDT 7,500 / person</p>
+        <a href="destination-detail.html" class="btn btn-emerald">View Itinerary</a>
+      </article>
+      <article class="card dest-card border-emerald" data-region="sylhet" data-price="6500">
+        <img src="images/sylhet.jpeg" alt="Canoe inside Ratargul Swamp Forest and tea gardens">
+        <span class="tag-emerald">Sylhet Tea &amp; Swamp Forest</span>
+        <h2>Sylhet &amp; Srimangal Retreat</h2>
+        <p>2 Days / 1 Night Ratargul, Jaflong &amp; Lawachara Rainforest.</p>
+        <p class="price-highlight">BDT 6,500 / person</p>
+        <a href="destination-detail.html" class="btn btn-emerald">View Itinerary</a>
+      </article>
+      <article class="card dest-card border-amber" data-region="hilltracts" data-price="8500">
+        <img src="images/bandarban.jpeg" alt="Misty hills and Boga Lake in Bandarban">
+        <span class="tag-amber">Hill Tracts Mountain Trek</span>
+        <h2>Bandarban &amp; Boga Lake</h2>
+        <p>3 Days / 2 Nights Nilgiri, Chimbuk Peak, Boga Lake &amp; Sangu River.</p>
+        <p class="price-highlight">BDT 8,500 / person</p>
+        <a href="destination-detail.html" class="btn btn-emerald">View Itinerary</a>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Sundarban Trails | House 42, Road 7A, Dhanmondi, Dhaka | +880 1711-000000</p>
+      <p class="footer-links">
+        <a href="index.html">Home</a> &bull;
+        <a href="about.html">About</a> &bull;
+        <a href="destinations.html">Destinations</a> &bull;
+        <a href="packages.html">Packages</a> &bull;
+        <a href="booking.html">Booking</a> &bull;
+        <a href="contact.html">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <button id="scrollTopBtn" aria-label="Scroll to Top" title="Back to top">&#8679;</button>
+  <script src="app.js"></script>
+</body>
+</html>

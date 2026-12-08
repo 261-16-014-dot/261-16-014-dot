@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Booking &amp; Cost Estimator | Sundarban Trails</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">Sundarban Trails</a>
+      <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages &amp; Pricing</a></li>
+          <li><a href="booking.html" class="active">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container section-pad">
+    <nav aria-label="Breadcrumb" class="breadcrumb"><a href="index.html">Home</a> &raquo; Booking</nav>
+    <h1>Online Tour Booking &amp; Live Cost Estimator</h1>
+    <div class="booking-layout">
+      <form id="bookingForm" novalidate>
+        <div class="form-row">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" required>
+          <span class="error-msg" id="errFullName"></span>
+        </div>
+        <div class="form-row">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" required>
+          <span class="error-msg" id="errEmail"></span>
+        </div>
+        <div class="form-row">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" required>
+          <span class="error-msg" id="errPhone"></span>
+        </div>
+        <div class="form-row">
+          <label for="travelDate">Travel Date *</label>
+          <input type="date" id="travelDate" required>
+          <span class="error-msg" id="errTravelDate"></span>
+        </div>
+        <div class="form-row">
+          <label for="travelers">Number of Travelers *</label>
+          <input type="number" id="travelers" min="1" max="30" value="1" required>
+          <span class="error-msg" id="errTravelers"></span>
+        </div>
+        <div class="form-row">
+          <label for="destination">Select Destination Package *</label>
+          <select id="destination">
+            <option value="9500">Sundarbans Mangrove Cruiser (BDT 9,500)</option>
+            <option value="7500">Cox's Bazar Coastal Escape (BDT 7,500)</option>
+            <option value="6500">Sylhet Tea &amp; Swamp Explorer (BDT 6,500)</option>
+            <option value="8500">Bandarban Cloud &amp; Lake Trek (BDT 8,500)</option>
+          </select>
+        </div>
+        <fieldset class="form-row">
+          <legend>Tour Type &amp; Optional Add-Ons</legend>
+          <label><input type="radio" name="tourType" value="group" checked> Scheduled Group Tour</label>
+          <label><input type="radio" name="tourType" value="private"> Private Family Charter</label>
+          <label><input type="checkbox" class="addon-cb" value="1500"> Private Hotel Upgrade (+BDT 1,500/person)</label>
+          <label><input type="checkbox" class="addon-cb" value="1000"> Dedicated Wildlife Photographer (+BDT 1,000/person)</label>
+        </fieldset>
+        <div class="form-row">
+          <label for="notes">Special Notes</label>
+          <textarea id="notes" rows="2"></textarea>
+        </div>
+        <button type="submit" class="btn btn-amber">Confirm Booking</button>
+        <button type="reset" class="btn btn-emerald" id="resetBookingBtn">Reset</button>
+        <div id="bookingFeedback" role="status" aria-live="polite"></div>
+      </form>
+
+      <aside class="estimator-box" aria-label="Live Cost Estimator">
+        <h2>Live Cost Summary</h2>
+        <p>Package Rate: <strong id="estRate">BDT 9,500</strong></p>
+        <p>Add-Ons Total: <strong id="estAddons">BDT 0</strong></p>
+        <p>Travelers: <strong id="estCount">1</strong></p>
+        <p>Subtotal: <strong id="estSubtotal">BDT 9,500</strong></p>
+        <p>Group Discount (10% for 5+): <strong id="estDiscount">- BDT 0</strong></p>
+        <hr>
+        <p class="final-total">Final Total: <strong id="estFinal">BDT 9,500</strong></p>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Sundarban Trails | House 42, Road 7A, Dhanmondi, Dhaka | +880 1711-000000</p>
+      <p class="footer-links">
+        <a href="index.html">Home</a> &bull;
+        <a href="about.html">About</a> &bull;
+        <a href="destinations.html">Destinations</a> &bull;
+        <a href="packages.html">Packages</a> &bull;
+        <a href="booking.html">Booking</a> &bull;
+        <a href="contact.html">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <button id="scrollTopBtn" aria-label="Scroll to Top" title="Back to top">&#8679;</button>
+  <script src="app.js"></script>
+</body>
+</html>
